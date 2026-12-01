@@ -147,6 +147,7 @@
 - **Prysm:** a modern, lightweight M3U IPTV player built with Expo / React. [[Source](https://github.com/dereferencex/prysm)]
 - **telly:** A beautiful, open-source live-TV experience for Android TV [[Source](https://github.com/johnpc/telly)]
 - **Tiviate:** A free, open-source IPTV player for Android TV, Fire TV, phones and tablets, with M3U, Xtream Codes, a full TV guide and 40 languages; bring your own subscription. [[Source](https://github.com/Amitk2108/tiviate)] [[Website](https://amitk2108.github.io/tiviate/)] ✴️
+- **Tuvora:** A free, open-source IPTV player for Android TV and Fire TV (also phones, Apple TV and desktop): M3U, Xtream Codes and Stalker playlists plus Jellyfin/Emby, with a full TV guide and catch-up. [[Source](https://github.com/paradox-kush/TuvoraTV)] [[Website](https://tuvora.co)] ✴️
 - **XPlayer:** A cross-platform IPTV / M3U player. [[Source](https://github.com/TNT-Likely/xplayer)] 📺
 
 ### Streaming - Self-hosted
