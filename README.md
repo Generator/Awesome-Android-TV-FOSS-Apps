@@ -62,6 +62,7 @@
 - **Lounge:** Ad-free launcher for Android TV and Google TV built around what you're watching: one Continue watching row across your apps and media server, live TV with a guide, a phone remote, and plugins for Jellyfin, Plex, Kodi, IPTV and more. [[Source](https://github.com/Gingerbreadfork/lounge)] ✴️
 - **Luncher:** A zero-permission, lightweight and customizable Android TV launcher that starts instantly. [[Source](https://github.com/CVasilakis/luncher)] [[F-Droid](https://f-droid.org/packages/com.luncher.launcher/)] ✴️
 - **Luxury TV:** A quiet, luxurious home screen and gold & silver clock screensaver for Android TV and Google TV. [[Source](https://github.com/esamyo/luxury-tv)] ✴️
+- **MonLauncher:** A clean, ad-free home screen for Android TV and Google TV, with a glass dock, your own wallpapers and icon pack support. [[Source](https://github.com/monfbull/MonLauncher)] ✴️
 - **My Kids TV:** A calm, ad-free home screen for your child's TV, with only the films and shows worth their time. [[Source](https://github.com/suboss87/my-kids-tv)] ✴️
 - **ShackScreen:**  a free launcher dashboard that turns the TV or tablet in your shack into a live radio dashboard. [[Source](https://github.com/maxhayim/ShackScreen)] ✴️
 - **TV Home:** Simple launcher for Android TV / Google TV with widgets and a Control Center; set up from the TV Remote apps over ADB. [[Source](https://github.com/HoangTran0410/tv-remote)] [[Website](https://tvremote.pages.dev)] ✴️
