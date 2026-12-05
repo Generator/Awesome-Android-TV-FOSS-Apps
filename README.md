@@ -150,6 +150,7 @@
 - **Tiviate:** A free, open-source IPTV player for Android TV, Fire TV, phones and tablets, with M3U, Xtream Codes, a full TV guide and 40 languages; bring your own subscription. [[Source](https://github.com/Amitk2108/tiviate)] [[Website](https://amitk2108.github.io/tiviate/)] ✴️
 - **Tuvora:** A free, open-source IPTV player for Android TV and Fire TV (also phones, Apple TV and desktop): M3U, Xtream Codes and Stalker playlists plus Jellyfin/Emby, with a full TV guide and catch-up. [[Source](https://github.com/paradox-kush/TuvoraTV)] [[Website](https://tuvora.co)] ✴️
 - **XPlayer:** A cross-platform IPTV / M3U player. [[Source](https://github.com/TNT-Likely/xplayer)] 📺
+- **Zapitch:** A fast, full-featured IPTV player for Android TV and Google TV, built for a remote: Xtream, M3U and Stalker portals, a guide with catch-up, live TV you can pause, and profiles with PINs and kids profiles; bring your own provider. [[Source](https://github.com/asndiallo/zapitch)] ✴️
 
 ### Streaming - Self-hosted
 
