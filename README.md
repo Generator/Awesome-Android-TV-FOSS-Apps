@@ -104,6 +104,7 @@
 
 ### Music Player
 
+- **Auxio:** A simple, rational music player for Android. [[Source](https://github.com/oxygencobalt/Auxio)] [[F-Droid](https://f-droid.org/app/org.oxycblt.auxio)]
 - **ZL-Music TV:** Apple Music TV-inspired open-source music player for Android TV with fluid aurora backgrounds, word-by-word lyrics, dark/light/system themes, custom D-pad navigation, and QR mobile web remote. [[Source](https://github.com/kaosZL/ZL_Musicos)]
 
 ### Streaming - YouTube
