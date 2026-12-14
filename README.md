@@ -126,6 +126,7 @@
 - **Flixclusive:** A modern streaming service app that provides users with a convenient way to play and watch the latest movies and TV shows available on the internet. [[Source](https://github.com/rhenwinch/Flixclusive)]
 - **Illumera:** Android TV streaming app for Stremio addons. [[Source](https://github.com/HereLiesAz/illumera)] ✴️
 - **Lumera:** Browse, discover, and stream content from Stremio-compatible addons. Connect your Stremio account to instantly import your existing addon collection. [[Source](https://github.com/LumeraD3v/Lumera)]
+- **Marquee:** Native Android TV and Fire OS app for Stremio and Nuvio add-ons, with DTS and TrueHD played as Dolby Digital 5.1 on any soundbar, preview thumbnails for any video and live TV with a guide. [[Source](https://github.com/bchoor/marquee)] ✴️
 - **Meow:** Cross-platform FOSS media client host (Android TV / phone / desktop / NAS) with danmaku, live TV and local library; import your own FongMi/TVBox/CatVod sources and JS/PY extensions. [[Source](https://github.com/upchr/meow)] ✴️
 - **NuvioTV:** A modern Android TV media player powered by the Stremio addon ecosystem. [[Source](https://github.com/tapframe/NuvioTV)]
 - **Rivulet:** A media library and BitTorrent player for desktop and Android TV — embedded mpv, in-process torrent engine. [[Source](https://github.com/baigcoder/rivulet)] ✴️
