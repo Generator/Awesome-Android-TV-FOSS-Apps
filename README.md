@@ -116,6 +116,7 @@
 - **oLusTifF:** Ad-free YouTube client for Android TV and phones in one app, with SponsorBlock and phone-to-TV casting, no account needed. [[Source](https://github.com/olustiff/olustiff-tube)]
 - **PipeTv:** Fast, ad-free YouTube client for Android TV, Google TV and Fire TV with SponsorBlock, no account or Google services needed [[Source](https://github.com/LimitedIO/PipeTv)] [[Website](https://limitedio.github.io/PipeTv/)] ✴️
 - **SmartTube:** An advanced (YouTube) player for Android TVs and TV boxes [[Source](https://github.com/yuliskov/smarttube)] [[Website](https://smarttubeapp.github.io/)]
+- **SmartTube Tech:** SmartTube fork with technology and science shelves (AI, DIY, robotics, green energy, off-grid), recent videos first and sports removed [[Source](https://github.com/edtlabs/Smarttube-Tech)]
 - **TizenTube Cobalt:** Experience TizenTube on other devices that are not Tizen [[Source](https://github.com/reisxd/TizenTubeCobalt)]
 - **WeTube:** A community-oriented Android TV client with the familiar YouTube TV interface, SponsorBlock, DeArrow and advanced controls. [[Source](https://github.com/llqw0dni/WeTube)] [[Website](https://llqw0dni.github.io/WeTube/)] ✴️
 
