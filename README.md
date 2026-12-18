@@ -198,6 +198,7 @@
 
 ### Connectivity
 
+- **DropWave Hub:** Shows a Windows PC's or Android phone's screen on the TV with sound, and sends files between TVs, phones and PCs over your own Wi-Fi, with no account or server. The phone app is also a remote for Android TV and Google TV. [[Source](https://github.com/lalitaryan1993/dropwave)] [[Website](https://dropwave.lalitaryan.com)] ⚠️ ✴️
 - **GTV Remote:** A modern, native macOS remote control & quick launcher for Google TV / Android TV. [[Source](https://github.com/badugisoft/gtv-remote)] ✴️
 - **KDE Connect:** A multi-platform app that allows your devices to communicate with each other [[Source](https://invent.kde.org/network/kdeconnect-android)] [[Website](https://community.kde.org/KDEConnect)] [[F-Droid](https://f-droid.org/en/packages/org.kde.kdeconnect_tp)] [[Google Play](https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp)] 🚫📺
 - **LinkLoom:** A Android TV Application To Show Browsers, History, Save Web Pages Links, Share Links Between Android Mobile app and TV [[Source](https://github.com/Yazan98/LinkLoomTv)] 🛑
