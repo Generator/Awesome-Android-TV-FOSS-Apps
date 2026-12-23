@@ -77,6 +77,7 @@
 ### App Store
 
 - **Aurora Store:** An alternate to Google's Play Store [[Source](https://gitlab.com/AuroraOSS/AuroraStore)] [[Website](https://auroraoss.com/)] [[F-Droid](https://f-droid.org/en/packages/com.aurora.store/)] 🖱️ ✴️
+- **Obtainium:** Get Android app updates directly from the source [[Source](https://github.com/ImranR98/Obtainium)] [[F-Droid](https://f-droid.org/en/packages/dev.imranr.obtainium/)] 🖱️
 - **Droid-ify:** A quick material F-Droid client [[Source](https://github.com/Droid-ify/client)] [[F-Droid](https://f-droid.org/en/packages/com.looker.droidify/)] 🖱️
 - **F-Droid Classic:** F-Droid client with the classic UI [[Source](https://git.bubu1.eu/Bubu/fdroidclassic)] [[F-Droid](https://f-droid.org/en/packages/eu.bubu1.fdroidclassic/)] 📺 🖱️ 🛑
 - **Flicky:** An FDroid client with a TV friendly UI [[Source](https://github.com/mlm-games/flicky)] [[F-Droid](https://f-droid.org/en/packages/app.flicky/)]
