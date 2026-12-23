@@ -194,6 +194,7 @@
 - **BiglyBT:** Fully featured open source bittorrent client and remote control [[Source](https://github.com/BiglySoftware/BiglyBT-Android)] [[Website](https://www.biglybt.com/)] [[F-Droid](https://f-droid.org/packages/com.biglybt.android.client/)]
 - **Debrify:** Cross-platform debrid manager for Real-Debrid, Torbox, and PikPak with streaming and download support [[Source](https://github.com/varunsalian/debrify)] [[Website](https://varunsalian.github.io/debrify/)] ✴️
 - **Download Navi:** A free and Open Source download manager [[Source](https://github.com/TachibanaGeneralLaboratories/download-navi)] [[F-Droid](https://f-droid.org/en/packages/com.tachibana.downloader/)] [[Google play](https://play.google.com/store/apps/details?id=com.tachibana.downloader)]
+- **Seedpipe:** Stream torrents to your own video player while they download, with the server built in and the video cached only in RAM. [[Source](https://github.com/lieranderl/seedpipe)] ✴️
 - **TorrServe:** Application for downloading torrents as HTTP files. Torrent connection is done localy. [[Source](https://github.com/YouROK/TorrServe)] [[F-Droid](https://f-droid.org/packages/ru.yourok.torrserve/)]
 
 ### Connectivity
