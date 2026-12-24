@@ -205,6 +205,7 @@
 - **KDE Connect:** A multi-platform app that allows your devices to communicate with each other [[Source](https://invent.kde.org/network/kdeconnect-android)] [[Website](https://community.kde.org/KDEConnect)] [[F-Droid](https://f-droid.org/en/packages/org.kde.kdeconnect_tp)] [[Google Play](https://play.google.com/store/apps/details?id=org.kde.kdeconnect_tp)] 🚫📺
 - **LinkLoom:** A Android TV Application To Show Browsers, History, Save Web Pages Links, Share Links Between Android Mobile app and TV [[Source](https://github.com/Yazan98/LinkLoomTv)] 🛑
 - **LocalSend:** Allows you to securely share files and messages with nearby devices over your local network without needing an internet connection [[Source](https://github.com/localsend/localsend)] [[F-Droid](https://f-droid.org/packages/org.localsend.localsend_app)] [[Google Play](https://play.google.com/store/apps/details?id=org.localsend.localsend_app)]
+- **TV Stream Link:** Send video links from Android or Chromium to Android TV over your local network. Direct streams open in a player; pages open in a remote-friendly browser. No cloud, account, or ads. [[Source](https://github.com/ToxaWest/TV-Stream-Link)] 📺 ✴️
 
 ### Remote
 
@@ -216,6 +217,7 @@
 - **MATVT:** Virtual Mouse for Android TV that can be controlled via remote itself. [[Source](https://github.com/virresh/matvt)]
 - **Nope Remote:** Android IR Remote Application with Custom Flows Support. [[Source](https://github.com/monuk7735/nope-remote)] [[F-Droid](https://f-droid.org/packages/com.monuk7735.nope.remote/)] [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.monuk7735.nope.remote)]
 - **TV Remote:** Control Android TV / Google TV from a phone, computer or browser, with no server or account; also ADB-based TV Setup, plus free IPTV channels and retro games apps for the TV. [[Source](https://github.com/HoangTran0410/tv-remote)] [[Website](https://tvremote.pages.dev)] ✴️
+- **TV Remote (Quick Settings):** Control Android TV and Google TV from a Quick Settings tile on your Android 14+ phone. No account or separate TV app required. [[Source](https://github.com/ToxaWest/tv-remote)] ✴️
 - **Universal Remote Card:** A completely customizable universal remote card for Home Assistant. [[Source](https://github.com/Nerwyn/universal-remote-card)]
 
 ### Gallery
