@@ -271,6 +271,7 @@
 - **Termux:** A free and open source cross-platform terminal emulator and IDE [[Source](https://github.com/termux/termux-app)] [[F-Droid](https://f-droid.org/en/packages/com.termux)] 🖱️
 - **TV Box Tools:** a launcher manager and ADB toolbox for Android TV and Google TV boxes. [[Source](https://github.com/smartago/tvboxtools)] [[Website](https://tvboxtools.com/)] ✴️
 - **WebDAV Provider:** An Android app that can expose WebDAV through Android's Storage Access Framework (SAF). [[Source](https://github.com/alexbakker/webdav-provider)] [[Google Play](https://play.google.com/store/apps/details?id=dev.rocli.android.webdav)] 💰 📺
+- [Android 16 KB Check](https://norynta.com/play-16kb-fix/) - Find which native libraries in APK and AAB files do not support Google Play's 16 KB memory pages.
 
 ### Debloat
 
