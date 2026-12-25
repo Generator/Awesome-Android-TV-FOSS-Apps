@@ -47,6 +47,7 @@
 
 ### Launcher
 
+- **Afnon:** Android TV home screen built around the prayer day: offline prayer times (245 cities), Qibla, adhan, Ramadan/Friday modes and Quran radio. Arabic, English and Indonesian; installs from your phone, no computer. [[Source](https://github.com/egyjs/afnon-android-tv-launcher)] [[Website](https://egyjs.github.io/afnon-android-tv-launcher/)] ✴️
 - **Arc Launcher:** A minimal, open-source Android TV launcher featuring WiFi data usage widget, an inbuilt OLED friendly screensaver, and improved UX. [[Source](https://github.com/meddouribadis/arclauncher)]
 - **Aura TV:** A fast, glass-clear home screen for Android TV: frosted glass over living photographs, 60 fps on a 1.5 GB TV. [[Source](https://github.com/cookedzera/aura-tv)]
 - **FLauncher (fork):** Alternative launcher for Android TV. [[Source](https://github.com/osrosal/flauncher)]
