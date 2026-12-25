@@ -229,6 +229,7 @@
 ### Notifications
 
 - **Heads-up:** Get the new heads-up notifications [[Source](https://github.com/SimenCodes/heads-up)] [[Google Play](https://play.google.com/store/apps/details?id=codes.simen.l50notifications)] 🚫
+- **Herald:** Doorbell, camera and Home Assistant alerts as cards over whatever is playing. [[Source](https://github.com/iwinties/herald)] [[Website](https://herald.tbrkr.co)] [[Google Play](https://play.google.com/store/apps/details?id=co.tbrkr.herald)] 💰 ✴️
 
 ### Screen Saver
 
