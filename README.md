@@ -51,6 +51,7 @@
 - **Aura TV:** A fast, glass-clear home screen for Android TV: frosted glass over living photographs, 60 fps on a 1.5 GB TV. [[Source](https://github.com/cookedzera/aura-tv)]
 - **FLauncher (fork):** Alternative launcher for Android TV. [[Source](https://github.com/osrosal/flauncher)]
 - **FLauncher:** Alternative launcher for Android TV. [[Source](https://gitlab.com/flauncher/flauncher)] [[Google Play](https://play.google.com/store/apps/details?id=me.efesser.flauncher)]
+- **GlassTV:** A home screen that takes its colors from what you're on, with a glass dock, live weather, search and a Control Center over any app. [[Source](https://github.com/theglassmaker/GlassTV-for-Android)] [[Website](https://theglassmaker.github.io/glasstv/)] ✴️
 - **Gothwad:** Made for Android TVs and Tablets, simple looking with advanced features, launcher notifications, recents apps, ad free, suitable for all types of devices. [[Source](https://github.com/gothwadtech/launcher)] ✴️
 - **Home Deck:** A neon home screen for Android TV. Free, offline by default. [[Source](https://github.com/glidiandev/home-deck)] [[Website](https://glidian.dev/home-deck/)] ✴️
 - **Hushtile:** Ad-free home screen for Android TV and Google TV, with a four-pane or Cinematic layout and built-in settings for 450+ tested TV models. [[Source](https://github.com/konoft/Hushtile)] ✴️
@@ -107,6 +108,8 @@
 ### Music Player
 
 - **Auxio:** A simple, rational music player for Android. [[Source](https://github.com/oxygencobalt/Auxio)] [[F-Droid](https://f-droid.org/app/org.oxycblt.auxio)]
+- **GlassBook:** Audiobook player for files on the TV, a USB drive or your Google Drive, with chapters, bookmarks and a sleep timer. [[Source](https://github.com/theglassmaker/GlassBook-for-Android)] [[Website](https://theglassmaker.github.io/glassbook/)] ⚠️ ✴️
+- **GlassCast:** Podcast player with read-along transcripts, playback speed, skip silence and a sleep timer. [[Source](https://github.com/theglassmaker/GlassCast-for-Android)] [[Website](https://theglassmaker.github.io/glasscast/)] ⚠️ ✴️
 - **ZL-Music TV:** Apple Music TV-inspired open-source music player for Android TV with fluid aurora backgrounds, word-by-word lyrics, dark/light/system themes, custom D-pad navigation, and QR mobile web remote. [[Source](https://github.com/kaosZL/ZL_Musicos)] [[Website](https://kaoszl.github.io/ZL_Musicos/)]
 
 ### Streaming - YouTube
