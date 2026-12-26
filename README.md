@@ -49,6 +49,7 @@
 
 - **Arc Launcher:** A minimal, open-source Android TV launcher featuring WiFi data usage widget, an inbuilt OLED friendly screensaver, and improved UX. [[Source](https://github.com/meddouribadis/arclauncher)]
 - **Aura TV:** A fast, glass-clear home screen for Android TV: frosted glass over living photographs, 60 fps on a 1.5 GB TV. [[Source](https://github.com/cookedzera/aura-tv)]
+- **CleanFrame TV:** A home screen for Android TV with apps, HDMI inputs, a photograph and the time. [[Source](https://github.com/mdrzn/cleanframe-tv)]
 - **FLauncher (fork):** Alternative launcher for Android TV. [[Source](https://github.com/osrosal/flauncher)]
 - **FLauncher:** Alternative launcher for Android TV. [[Source](https://gitlab.com/flauncher/flauncher)] [[Google Play](https://play.google.com/store/apps/details?id=me.efesser.flauncher)]
 - **GlassTV:** A home screen that takes its colors from what you're on, with a glass dock, live weather, search and a Control Center over any app. [[Source](https://github.com/theglassmaker/GlassTV-for-Android)] [[Website](https://theglassmaker.github.io/glasstv/)] ✴️
