@@ -155,6 +155,7 @@
 - **Lumora:** A fast, lightweight IPTV and personal-media client for Android, Android TV, Fire TV. [[Source](https://github.com/disclosurez/Lumora)] ✴️
 - **M3U:** Stream media player on Android devices. [[Source](https://github.com/realOxy/M3UAndroid)] [[F-Droid](https://apt.izzysoft.de/fdroid/index/apk/com.lagradost.cloudstream3)] 🛑
 - **Megacubo:** Cross-platform IPTV player for Windows, Linux, macOS and Android with support for M3U playlists, live TV streams, bookmarks, history, miniplayer mode and community lists. [[Source](https://github.com/EdenwareApps/Megacubo)] [[Website](https://megacubo.tv)]
+- **MonkTV:** A free, open-source player for your own sources: Xtream Codes, M3U, Stalker portals, Jellyfin and Stremio add-ons in one library, with a TV guide and one connection at a time; also on phones, Apple TV, LG and Samsung TVs, desktop and web. [[Source](https://github.com/getmonktv/MonkTV)] [[Website](https://getmonktv.github.io/website/)] ✴️
 - **Nimbus:** A fast, free and open-source IPTV player for Android TV and Fire TV: live TV with a full guide, catch-up, films and series. [[Source](https://github.com/lucasclgibson/nimbus)] ✴️
 - **OwnTV:** Your own IPTV player for Android TV. [[Source](https://github.com/ahXN00/OwnTV)] ✴️
 - **Prysm:** a modern, lightweight M3U IPTV player built with Expo / React. [[Source](https://github.com/dereferencex/prysm)]
