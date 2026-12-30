@@ -115,6 +115,7 @@
 
 ### Streaming - YouTube
 
+- **Cathode:** Video client with its own interface on SmartTube's engine, with comments and live chat next to the video. [[Source](https://github.com/AndrianLeah/cathode)] [[Website](https://andrianleah.github.io/cathode/)] ✴️
 - **Clipious:** Client for Invidious, the privacy focused YouTube front end [[Source](https://github.com/lamarios/clipious)] [[F-Droid](https://f-droid.org/packages/com.github.lamarios.clipious/)] 🛑
 - **Flow:** A modern, feature-rich YouTube and YouTube Music client with local recommendation. [[Source](https://github.com/A-EDev/flow)] [[Website](https://flow.aedev.me/)] [[IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/io.github.aedev.flow)]
 - **NewPipe:** Lightweight YouTube frontend [[Source](https://github.com/TeamNewPipe/NewPipe)] [[Website](https://newpipe.net/)] [[F-Droid](https://f-droid.org/packages/org.schabi.newpipe/)]
