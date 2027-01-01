@@ -59,6 +59,7 @@
 - **KIDŌ:** A command-center home screen for Android TV. No ads, no internet access. [[Source](https://github.com/glidiandev/kido)] [[Website](https://glidian.dev/kido/)] ✴️
 - **Koolest TV:** A fast, ad-free home screen for Android TV and Google TV on any brand, in the look of Glass design, iOS style app. [[Source](https://github.com/KoolestTVLauncher/Koolest-TV-Launcher)] [[Website](https://koolesttvlauncher.github.io/)] ✴️
 - **LTvLauncher:** A minimal, open-source Android TV launcher featuring WiFi data usage widget, an inbuilt OLED friendly screensaver, and improved UX. [[Source](https://github.com/LeanBitLab/LtvLauncher)]
+- **Lanternfish Launcher:** An ad-free home screen you fill yourself, where each app takes over the screen with its own color and shape. [[Source](https://github.com/AndrianLeah/lanternfish-launcher)] [[Website](https://andrianleah.github.io/lanternfish-launcher/)] ✴️
 - **LeanbackLauncher:** Google Leanback Launcher on steroids. [[Source](https://github.com/tsynik/LeanbackLauncher)]
 - **Lightning Launcher:** A lightning-fast app launcher designed for big screens. Fully compatible with Meta Quest & Android TV. [[Source](https://github.com/threethan/LightningLauncher)]
 - **Lounge:** Ad-free launcher for Android TV and Google TV built around what you're watching: one Continue watching row across your apps and media server, live TV with a guide, a phone remote, and plugins for Jellyfin, Plex, Kodi, IPTV and more. [[Source](https://github.com/Gingerbreadfork/lounge)] ✴️
