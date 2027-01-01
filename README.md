@@ -177,6 +177,7 @@
 ### Streaming - Twitch
 
 - **SmartTwitchTV:** A Twitch web client that works on Android TVs [[Source](https://github.com/fgl27/SmartTwitchTV)] [[Google Play](https://play.google.com/store/apps/details?id=com.fgl27.twitch)]
+- **Xtra TV:** Unofficial Twitch client made for the remote, with live chat, emotes, past broadcasts and clips. [[Source](https://github.com/AndrianLeah/xtra-tv)] [[Website](https://andrianleah.github.io/xtra-tv/)] ✴️
 
 ### Streaming - Other
 
