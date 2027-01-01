@@ -172,6 +172,7 @@
 - **Jellyfin:** A Free Software Media System that puts you in control of managing and streaming your media [[Source](https://github.com/jellyfin/jellyfin-androidtv)] [[Website](https://jellyfin.org/)] [[F-Droid](https://f-droid.org/en/packages/org.jellyfin.androidtv/)] [[Google Play](https://play.google.com/store/apps/details?id=org.jellyfin.androidtv)]
   - **Jellyfin 3rd Party Clients:** [Awesome Jellyfin](https://github.com/awesome-jellyfin/awesome-jellyfin/blob/main/CLIENTS.md#android-tv)
 - **Reelay:** Custom Plex client for Android TV. [[Source](https://github.com/Midge-dev/reelay)] ✴️
+- **Velvet:** Self-hosted 4K HDR home cinema with a Rust server, native Zig/GLES TV app, and browser phone remote. [[Source](https://github.com/getvelvet/velvet)] [[Website](https://getvelvet.tv)] ✴️
 
 ### Streaming - Twitch
 
