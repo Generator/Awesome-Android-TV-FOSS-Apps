@@ -159,6 +159,7 @@
 - **Nimbus:** A fast, free and open-source IPTV player for Android TV and Fire TV: live TV with a full guide, catch-up, films and series. [[Source](https://github.com/lucasclgibson/nimbus)] ✴️
 - **OwnTV:** Your own IPTV player for Android TV. [[Source](https://github.com/ahXN00/OwnTV)] ✴️
 - **Prysm:** a modern, lightweight M3U IPTV player built with Expo / React. [[Source](https://github.com/dereferencex/prysm)]
+- **TappyTV:** A simple, free IPTV player for Android TV: your own M3U lists, favorites, and filters for country and quality. [[Source](https://github.com/tylerdurden4285/TappyTV)] [[Website](https://tylerdurden4285.github.io/TappyTV/)] ✴️
 - **telly:** A beautiful, open-source live-TV experience for Android TV [[Source](https://github.com/johnpc/telly)]
 - **Tiviate:** A free, open-source IPTV player for Android TV, Fire TV, phones and tablets, with M3U, Xtream Codes, a full TV guide and 40 languages; bring your own subscription. [[Source](https://github.com/Amitk2108/tiviate)] [[Website](https://amitk2108.github.io/tiviate/)] ✴️
 - **Tuvora:** A free, open-source IPTV player for Android TV and Fire TV (also phones, Apple TV and desktop): M3U, Xtream Codes and Stalker playlists plus Jellyfin/Emby, with a full TV guide and catch-up. [[Source](https://github.com/paradox-kush/TuvoraTV)] [[Website](https://tuvora.co)] ✴️
