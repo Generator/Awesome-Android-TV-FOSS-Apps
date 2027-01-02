@@ -111,6 +111,7 @@
 - **Auxio:** A simple, rational music player for Android. [[Source](https://github.com/oxygencobalt/Auxio)] [[F-Droid](https://f-droid.org/app/org.oxycblt.auxio)]
 - **GlassBook:** Audiobook player for files on the TV, a USB drive or your Google Drive, with chapters, bookmarks and a sleep timer. [[Source](https://github.com/theglassmaker/GlassBook-for-Android)] [[Website](https://theglassmaker.github.io/glassbook/)] ⚠️ ✴️
 - **GlassCast:** Podcast player with read-along transcripts, playback speed, skip silence and a sleep timer. [[Source](https://github.com/theglassmaker/GlassCast-for-Android)] [[Website](https://theglassmaker.github.io/glasscast/)] ⚠️ ✴️
+- **LilyBloom Music:** YouTube Music client with an Android TV companion, synced lyrics, and Listen Together rooms. [[Source](https://github.com/21xthSerenade/LilyBloom-Music)] [[Website](https://lilybloom-music.vercel.app/)]
 - **ZL-Music TV:** Apple Music TV-inspired open-source music player for Android TV with fluid aurora backgrounds, word-by-word lyrics, dark/light/system themes, custom D-pad navigation, and QR mobile web remote. [[Source](https://github.com/kaosZL/ZL_Musicos)] [[Website](https://kaoszl.github.io/ZL_Musicos/)]
 
 ### Streaming - YouTube
